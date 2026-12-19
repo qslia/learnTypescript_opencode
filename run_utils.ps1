@@ -13,7 +13,7 @@ if ($tsFiles.Count -eq 0) {
         Write-Host "--------------------------------------------------" -ForegroundColor White
         
         # Execute using npx ts-node
-        npx tsx $file
+        npx tsx $file 
         
         Write-Host "Finished executing: $file" -ForegroundColor Cyan
     }
