@@ -9,9 +9,9 @@ const user: [number, string] = [1, "Admin"];
 
 // Enums
 enum Role {
-	Admin,
-	User,
-	Guest
+    Admin,
+    User,
+    Guest
 }
 
 const currentRole: Role = Role.Admin;
