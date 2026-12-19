@@ -1,0 +1,126 @@
+:root {
+    --primary: #059669;
+    --primary-hover: #047857;
+    --bg: #f0fdf4;
+    --card-bg: #ffffff;
+    --text: #064e3b;
+    --text-muted: #374151;
+    --border: #d1fae5;
+    --accent: #fbbf24;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: var(--card-bg);
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    border: 1px solid var(--border);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    font-size: 2.25rem;
+    color: var(--primary);
+}
+
+header p {
+    color: var(--text-muted);
+}
+
+.converter-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.input-group label {
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+input, select {
+    padding: 0.75rem;
+    border: 2px solid var(--border);
+    border-radius: 0.75rem;
+    font-size: 1rem;
+    background: #fafafa;
+}
+
+input:focus, select:focus {
+    border-color: var(--primary);
+    outline: none;
+}
+
+#convertBtn {
+    grid-column: span 2;
+    padding: 1rem;
+    background-color: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 0.75rem;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.2s;
+}
+
+#convertBtn:hover {
+    background-color: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+#convertBtn:active {
+    transform: translateY(0);
+}
+
+.result-card {
+    background: var(--bg);
+    padding: 1.5rem;
+    border-radius: 1rem;
+    text-align: center;
+    border: 1px dashed var(--primary);
+}
+
+.result-card p {
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+
+#resultValue {
+    color: var(--primary);
+}
+
+#resultUnit {
+    font-size: 1.25rem;
+    color: var(--text-muted);
+}
